@@ -15,7 +15,7 @@ Bei erfolgreicher Token übergabe kann das Modul via `Query String Parameters` d
 
 Bei jedem reload des Moduls wird geprüft, ob das Token im localStorage (CLX.LoginToken) zur `InstanceId` und zur `language` in der `appConfig.js` passt.
 
-Ist die Prüfung ungleich muss eine Authorization durgeführt werden.
+Ist die Prüfung ungleich muss eine Authorization durchgeführt werden.
 
 ***
 
