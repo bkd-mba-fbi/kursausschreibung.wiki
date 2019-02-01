@@ -1,0 +1,28 @@
+Im `seetings.js` File können diverse Einstellungen zum verhalten des Moduels eingestellt werden.
+
+***
+
+* `initialListFilters` der Anlässe
+  * Welche Veranstalter sollen angezeigt werden
+  * Nach Kategorien
+  * Nach Anlasslevel
+  * Nach AnlassTyp
+  * Nach Status
+* `itemsPerPage` Das Paging für die Anzahl Anlässe pro Seite ist konfigurierbar
+* `eventList` `eventDetails` Für die Anlassliste/-details sind der Titel und die angezeigten Felder konfigurierbar
+* `showBreadcrumbs` 
+* `showEventText `Anlasstexte können ein- und ausgeblendet werden. Formatierungen aus Evento NG werden auch in HTML gleich dargestellt
+* `badgeFreeSeats` Batch einblendbar Anzahl Freiplätze
+* `canDoSubscription` Bei welchem Status können Anmeldungen gemacht werden (z.B. `"red": true` heisst es können Anmeldungen auf die Warteliste gemacht werden). 
+* `formFields` Pro «Anlasstyp» kann gesteuert werden welche Personendaten Felder angezeigt werden und welche Pflicht sind
+* `showLanguageButton` Die Sprache der Navigation kann ausgeschaltet werden
+* `local` Das Modul ist zweisprachig (de-CH, fr-CH): die Texte sind frei übersetzbar
+* `status-lamps` Das Ampelsystem für die Anmeldung auf publizierte Anlässe lässt sich individuell einstellen
+* `logoLink` Ein Logo mit Link lässt sich im rechten Grid einblenden
+* `showContact` Kontakt Card kann eigens mit HTML konfiguriert werden
+* `twitterHandle` Die Twitter Timeline kann eingeblendet werden
+* `displayRightSide` Rechte Seite des Grid wird vollkommen ausgeblendet (false). Rechteseite wird unterhalb Kursliste angezeigt. Der Center Teil übernimmt den rechten ¼.s
+* `eventCategoryDropdown` Die Navigation der Kategorien wird als Dropdown der «AreaOfEducation» angezeigt (Mobil klick sonst Hover). Der Center Teil übernimmt den linken ¼
+* `sortEventList` nach welcher Eigenschaft die die Anlassliste sortiert wird
+* `languageOfInstructionFilter` Wenn `true` werden nur die Anlässe `languageOfInstruction` gemäss content Sprache angezeigt
+***
