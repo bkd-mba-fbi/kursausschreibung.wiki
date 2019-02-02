@@ -1,4 +1,4 @@
-Im `seetings.js` File können diverse Einstellungen zum verhalten des Moduels eingestellt werden.
+Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls eingestellt werden.
 
 ***
 
