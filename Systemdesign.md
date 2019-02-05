@@ -1,0 +1,5 @@
+Das Modul wurde mit dem Ansatz Mobile First entwickelt. Es beinhaltet die 4 Komponenten Top-Navigation und Main. Es unterstützt 3 Breakpoints für Mobil, Tablet und Desktop . Hierzu hilft das CSS Framework (UIkit).
+
+Komponenten | Daten/Funktion  | Mobil | Tablet | Desktop
+----------- | -------------- | ----- | ------ | ------ 
+Top Navigation | Daten von Events «AreaOfEducation» (Route) Sortierung alphabetisch aufsteigend | 100% fixedMobil | 100% fixed| 100% fixed
