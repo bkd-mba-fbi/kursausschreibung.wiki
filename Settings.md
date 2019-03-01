@@ -25,4 +25,5 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
 * `eventCategoryDropdown` Die Navigation der Kategorien wird als Dropdown der «AreaOfEducation» angezeigt (Mobil klick sonst Hover). Der Center Teil übernimmt den linken ¼
 * `sortEventList` nach welcher Eigenschaft die die Anlassliste sortiert wird
 * `languageOfInstructionFilter` Wenn `true` werden nur die Anlässe `languageOfInstruction` gemäss content Sprache angezeigt
+* `personDefaultValue` Personenfelder die nicht in Form sind oder nicht benötigt werden, können mittels dieser Eigenschaft auf einen Standardwert einstellen. Es wird der `null` value in Personenmodell überschrieben. bsp. `{"CountryId": "CH"}`
 ***
