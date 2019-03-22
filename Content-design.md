@@ -70,3 +70,100 @@ Es gibt immer 2 Objekte des EventText (pro AnlassId und CultureInfo). Die Number
 * intervalSec int
 * Funktionalität: Wenn «activ» true wird gemäss «intervalSec» GET Events/{id} abgefragt, wie viele Plätze noch frei sind. Die Anzeige erfolgt Top Left des Anmeldebutton.
 
+### Personendaten (Anmeldung)
+
+Bei einer Anmeldung wir immer der Request …/UserSettings/ abgefragt werden. Ist die Response Eigenschaft IdPerson = 0 muss der Interessent seine Personendaten eingeben. 
+
+Ist die IdPerson != 0 Wird der Fullname angezeigt und der Interessent muss keine Personenangaben eingeben. 
+
+> Ihre Anmeldung wird gemäss Ihrem Login {{Fullname}} erstellt .
+
+**Bsp. Response UserSeetings:**
+
+`{
+    "Id": "L2575",
+    "IdPerson": 2575,
+    "FullName": "Max Muster",
+    "UiCulture": "de-CH",
+    "ApplicationScope": "Public"
+}`
+
+Die Person muss nur die Anmeldedetails falls vorhanden eingeben.
+
+Komponenten | Daten/Funktion  | Mobil | Tablet | Desktop
+----------- | -------------- | ----- | ------ | ------ 
+Top Navigation | Prozess: **Personaldaten** > Bestätigung | 100% fixed | 100% fixed | 100% fixed
+Main links | Daten von Events `EventCategory` (Route) (aktuelle markierte FETT). Sortierung alphabetisch aufsteigend | More Navigation | 25% o. settings.js | 25% o. settings.js
+Center | Detail des ausgewählten Events. Personendetail Daten (konfigurierbar pro EventTyp). Anmeldedetails des Events falls sichtbar Internet. `button` ANMELDEN und ZURÜCK | 100% | Container 75% |	Container 50%
+Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo), Legende Beschreibung der Anmeldestatus (konfigurierbar, mehrsprachig), Kontakte konfigurierbar, Konfigurierbare Timelines (Twitter, Facebook) | Unterhalb Center 100% |	Unterhalb Center 100% | Container 25%
+
+**Personendetail:**
+Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTypeId» gesteuert werden (Standard Mussfelder: FormOfAddress, Email2, LastName, FirstName, Birthdate). Die anzuzeigenden Label müssen mehrsprachig sein.
+
+* Label `string`
+* FieldId `string`
+* Required `bool`
+
+**Folgende Felder werden oninput validiert (Ok grüner Rahmen; NOK roter Rahmen)**
+* Birthdate `input Types date`
+* Email2 `input Types email`
+* PhoneMobile `input Types tel`
+* PhonePrivate `input Types tel`
+* SocialSecurityNumber (EAN13 https://www.sozialversicherungsnummer.ch/aufbau-neu.htm)
+* StayPermit gefüllt muss auch StayPermitExpiry `date` ausgefüllt werden
+
+
+**Anmeldedetails:**
+Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
+
+* DropdownItems
+* Required
+* ShowAsRadioButtons
+* Sort
+* Tooltip
+* VssStyle
+* ReadOnly
+* VssBezeichnung
+
+`"VssStyle": "HE"` (Überschrift) wird Fett angezeigt und ohne Eingabefeld
+> ![DarstellungAnmeldedetails](/erz-mba-fbi/kursausschreibung/blob/master/wiki/DarstellungAnmeldedetails.jpg)
+
+**DropdownItems:**
+* FormsOfAddress > `GET DropDownItems/FormsOfAddress`
+* Country > `GET DropDownItems/Countries`
+* NativeLanguage > `GET DropDownItems/NativeLanguages`
+* Nationality > GET `DropDownItems/Nationalities`
+* StayPermit > GET `DropDownItems/StayPermits`
+* Profession > GET `DropDownItems/Professions`
+
+**Rechnungsadresse an Firma (Model Addresses):**
+* Company
+* AddressLine1
+* Zip
+* Location
+
+**Anmeldedetails (SubscriptionDetails)**
+* `GET Events/{idevent}/SubscriptionDetails`
+
+**Anmelden:**
+Beim POST muss die folgende Reihenfolge eingehalten werden: Vor der definitiven Anmeldung wird in jedem Fall nochmals geprüft, ob es möglich ist, sich an den Kurs anzumelden. GET Events/{id} der Event Status ist “green”. Wenn eintrifft, dass der Event nicht mehr anmeldbar ist, wird dem Interessenten die folgende Meldung angezeigt.
+> «Der Kurs ist inzwischen nicht mehr anmeldbar. »
+1. `POST Persons/` > Wenn 202 Accepted mit dem Custom-Header > X-Duplicate als Anwort zurück kommt wird ein PUT Request abgesetzt. Wird beim PUT (Duplikat) ein Error `> http-status 400 < 499` zurückgemeldet. Wird ein Anmeldung ohne Änderung der Personendaten vorgenommen
+2. `POST Addresses/` (idPerson)
+3. `POST Subscriptions/` (idEvent, idPerson). Bei einem error `> http-status 400 < 499` wird dem Benutzer die Fehlermeldung der Antwort angezeigt.
+
+### Bestätigung (Anmeldung)
+
+Komponenten | Daten/Funktion  | Mobil | Tablet | Desktop
+----------- | -------------- | ----- | ------ | ------ 
+Top Navigation | Prozess: Personaldaten > **Bestätigung** | 100% fixed | 100% fixed | 100% fixed
+Main links | Daten von Events `EventCategory` (Route) (aktuelle markierte FETT). Sortierung alphabetisch aufsteigend | More Navigation | 25% o. settings.js | 25% o. settings.js
+Center | Überschrift FETT mit einem Anmeldebestätigungstext aus den local keys `thankYou` oder `thankYouWaitingList` und `officeAddress`. Ihre Angaben: Alle von der Person ausgefüllten Formularfelder und Anmeldedetails. **Button** _Zurück zur Kursübersicht_ | 100% | Container 75% | Container 50%
+Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo), Legende Beschreibung der Anmeldestatus (konfigurierbar, mehrsprachig), Kontakte konfigurierbar, Konfigurierbare Timelines (Twitter, Facebook) | Unterhalb Center 100% |	Unterhalb Center 100% | Container 25%
+
+### Fehler Handling
+Das CLX.Evento JS Framework (Ember) hat ein «Error Handling» für jqXHR Request eingebaut. Die Rest API von CLX ist auch mit einem eigenen «Error Handling» ausgestattet.
+
+In der JS Applikation wird der/die Interessent/in informiert falls ein API Request auf Evento nicht erfolgreich abgeschlossen werden konnte und es bei weiteren Verarbeitung zu Folgefehler kommen kann.
+
+Meldung (mehrsprachig): Es ist zu einem unvorhergesehenen Fehler gekommen. Bitte versuchen Sie es nochmals.
