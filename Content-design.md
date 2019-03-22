@@ -166,4 +166,5 @@ Das CLX.Evento JS Framework (Ember) hat ein «Error Handling» für jqXHR Reques
 
 In der JS Applikation wird der/die Interessent/in informiert falls ein API Request auf Evento nicht erfolgreich abgeschlossen werden konnte und es bei weiteren Verarbeitung zu Folgefehler kommen kann.
 
-Meldung (mehrsprachig): Es ist zu einem unvorhergesehenen Fehler gekommen. Bitte versuchen Sie es nochmals.
+local key `errorMessage` 
+> Es ist zu einem unvorhergesehenen Fehler gekommen. Bitte versuchen Sie es nochmals.
