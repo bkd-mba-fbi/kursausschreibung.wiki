@@ -22,4 +22,4 @@ Alle anderen Verzeichnisse und Dateien können Änderungen beinhalten sind aber 
 * [Responsive](/erz-mba-fbi/kursausschreibung/wiki/Responsive)
 * [Authentifizierung](/erz-mba-fbi/kursausschreibung/wiki/Authentifizierung)
 * [Settings](/erz-mba-fbi/kursausschreibung/wiki/Settings)
-* [Content design](/erz-mba-fbi/kursausschreibung/wiki/Systemdesign)
+* [Content design](/erz-mba-fbi/kursausschreibung/wiki/Content-design)
