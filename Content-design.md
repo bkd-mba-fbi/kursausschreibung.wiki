@@ -98,7 +98,7 @@ Center | Detail des ausgewählten Events. Personendetail Daten (konfigurierbar p
 Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo), Legende Beschreibung der Anmeldestatus (konfigurierbar, mehrsprachig), Kontakte konfigurierbar, Konfigurierbare Timelines (Twitter, Facebook) | Unterhalb Center 100% |	Unterhalb Center 100% | Container 25%
 
 **Personendetail:**
-Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTypeId» gesteuert werden (Standard Mussfelder: FormOfAddress, Email2, LastName, FirstName, Birthdate). Die anzuzeigenden Label müssen mehrsprachig sein.
+Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTypeId» gesteuert werden (Standard Mussfelder: LastName, FirstName). Die anzuzeigenden Label müssen mehrsprachig sein.
 
 * Label `string`
 * FieldId `string`
@@ -150,7 +150,7 @@ Beim POST muss die folgende Reihenfolge eingehalten werden: Vor der definitiven 
 > «Der Kurs ist inzwischen nicht mehr anmeldbar. »
 1. `POST Persons/` > Wenn 202 Accepted mit dem Custom-Header > X-Duplicate als Anwort zurück kommt wird ein PUT Request abgesetzt. Wird beim PUT (Duplikat) ein Error `> http-status 400 < 499` zurückgemeldet. Wird ein Anmeldung ohne Änderung der Personendaten vorgenommen
 2. `POST Addresses/` (idPerson)
-3. `POST Subscriptions/` (idEvent, idPerson). Bei einem error `> http-status 400 < 499` wird dem Benutzer die Fehlermeldung der Antwort angezeigt.
+3. `POST Subscriptions/` (idEvent, idPerson). Bei einem error `> http-status 400 zwischen 499` wird dem Benutzer die Fehlermeldung der Antwort angezeigt.
 
 ### Bestätigung (Anmeldung)
 
