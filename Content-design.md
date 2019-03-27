@@ -126,7 +126,7 @@ Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
 * VssBezeichnung
 
 `"VssStyle": "HE"` (Überschrift) wird Fett angezeigt und ohne Eingabefeld
-> ![DarstellungAnmeldedetails](/erz-mba-fbi/kursausschreibung/blob/master/wiki/DarstellungAnmeldedetails.jpg)
+> ![DarstellungAnmeldedetails](/erz-mba-fbi/kursausschreibung/blob/develop/wiki/DarstellungAnmeldedetails.jpg)
 
 **DropdownItems:**
 * FormsOfAddress > `GET DropDownItems/FormsOfAddress`
