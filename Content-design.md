@@ -32,6 +32,8 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 
 ### Detailbeschreibung (Anlass)
 
+**Bemerkung:** Die  URL `/uid/<event-id>` leitet weiter auf die Detailbeschreibung des gegebenen Anlasses.
+
 Details des Events werde wie folgt geladen.
 
 * `GET Events/id`
