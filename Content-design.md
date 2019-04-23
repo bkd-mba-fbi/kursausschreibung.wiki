@@ -32,7 +32,7 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 
 ### Detailbeschreibung (Anlass)
 
-**Bemerkung:** Die  URL `/uid/{{eventId}}` leitet weiter auf die Detailbeschreibung des gegebenen Anlasses.
+**Bemerkung:** Die  URL `#/uid/{{eventId}}` leitet weiter auf die Detailbeschreibung des gegebenen Anlasses.
 
 Details des Events werde wie folgt geladen.
 
