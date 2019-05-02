@@ -60,8 +60,16 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 Es gibt immer 2 Objekte des EventText (pro AnlassId und CultureInfo). Die Number ist dabei die Beziehung zwischen Label und Memo. Der Type kennzeichnet «Label» oder «Memo». Im Value ist der effektive Wert.
 ***
 
-**Lektionen (bsp. Darstellung):**
+**Lektionen:**
 
+Sind Lektionen auf dem Event wird das Label zu Download Button für eine ics Datei die als Kalendereintrag heruntergeladen werden angezeigt (Tooltip key local `lessonExportToIcs`).
+
+**ics Eigenschaften**
+* **`SUMMARY`**: `event.Designation +' ('+event.Leadership+')'` falls `Leadership` nicht leer
+* **`LOCATION`**: `event.ResourceDesignation + ', ' + event.BuildingName + ', ' + event.BuildingAddress + ' ' + event.BuildingZip +' '+ event.BuildingLocation` falls kein Raum zugewiesen ist wird die `Location` des events angezeigt
+* **`DESCRIPTION`**: `lesson.Designation`
+
+_bsp. Darstellung_
 > * 27.03.2018 10:00 – 12:00
 > * 25.04.2018 11:15 – 12:00
 > * 26.04.2018 09:00 – 12:00
