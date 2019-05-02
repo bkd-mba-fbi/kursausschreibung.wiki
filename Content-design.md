@@ -18,6 +18,10 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 * SubscriptionDateFrom, SubscriptionTimeFrom und SubscriptionDateTo, SubscriptionTimeTo now valid (From `null` wird Heute – 1 Tag als vergleichswert benutzt.)
 * FreeSeats > 0
 
+`chartreuse` Event:
+* Wie `Green`
+* `(MaxParticipants-FreeSeats) >= MinParticipants`
+
 `Yellow` Event:
 * AllowSubscriptionInternetByStatus = true
 * TypeOfSubscription != 1 (nicht erlaubt)
