@@ -62,7 +62,7 @@ Es gibt immer 2 Objekte des EventText (pro AnlassId und CultureInfo). Die Number
 
 **Lektionen:**
 
-Sind Lektionen auf dem Event wird das Label zu Download Button für eine ics Datei die als Kalendereintrag heruntergeladen werden angezeigt (Tooltip key local `lessonExportToIcs`).
+Sind Lektionen auf dem Event, wird das Label zum Link für eine ics Datei die als Kalendereintrag heruntergeladen werden kann (Tooltip local key `lessonExportToIcs`). Die ics Datei wird mittels [ics.js](https://github.com/nwcell/ics.js/) erstellt
 
 **ics Eigenschaften**
 * **`SUMMARY`**: `event.Designation +' ('+event.Leadership+')'` falls `Leadership` nicht leer
