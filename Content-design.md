@@ -1,5 +1,7 @@
 Das Modul wurde mit dem Ansatz Mobile First entwickelt. Es beinhaltet die 2 Komponenten Top-Navigation `100%` und Main `Grid 25% 50% 25%`. Es unterstützt 3 Breakpoints für Mobil, Tablet und Desktop . Hierzu hilft das CSS Framework (UIkit).
 
+Bei jedem Routen Wechsel wird mittels `scrollIntoView({behavior: 'smooth'}` zum root Element `#kursausschreibung-root` gescrollt.
+
 ### Startseite (Suchen)
 
 Komponenten | Daten/Funktion  | Mobil | Tablet | Desktop
@@ -78,6 +80,7 @@ Es gibt immer 2 Objekte des EventText (pro AnlassId und CultureInfo). Die Number
 
 ### Personendaten (Anmeldung)
 
+Beim Wechsel der Route zur Anmeldung wird mittels `scrollIntoView` zu `subscriptionForm` gescrollt. 
 Bei einer Anmeldung wir immer der Request …/UserSettings/ abgefragt werden. Ist die Response Eigenschaft IdPerson = 0 muss der Interessent seine Personendaten eingeben. 
 
 Ist die IdPerson != 0 Wird der Fullname angezeigt und der Interessent muss keine Personenangaben eingeben. 
