@@ -66,7 +66,7 @@ Sind Lektionen auf dem Event, wird das Label zum Link für eine ics Datei die al
 
 **ics Eigenschaften**
 * **`SUMMARY`**: `event.Designation +' ('+event.Leadership+')'` falls `Leadership` nicht leer
-* **`LOCATION`**: `event.ResourceDesignation + ', ' + event.BuildingName + ', ' + event.BuildingAddress + ' ' + event.BuildingZip +' '+ event.BuildingLocation` falls kein Raum zugewiesen ist wird die `Location` des events angezeigt
+* **`LOCATION`**: `event.ResourceDesignation + ', ' + event.BuildingName + ', ' + event.BuildingAddress + ', ' + event.BuildingZip +' '+ event.BuildingLocation` falls kein Raum zugewiesen ist wird die `Location` des events angezeigt
 * **`DESCRIPTION`**: `lesson.Designation`
 
 _bsp. Darstellung_
@@ -122,6 +122,7 @@ Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTy
 * Required `bool`
 
 **Folgende Felder werden oninput validiert (Ok grüner Rahmen; NOK roter Rahmen)**
+* `Zip` falls die PLZ einer `Location` gefunden wird wird diese beim wechseln des focus(onfocus) ins `Location` Feld geschrieben, falls `Location` Feld nicht schon gefüllt. #53
 * Birthdate `input Types date`
 * Email2 `input Types email`
 * PhoneMobile `input Types tel`
