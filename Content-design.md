@@ -122,7 +122,7 @@ Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTy
 * Required `bool`
 
 **Folgende Felder werden oninput validiert (Ok grüner Rahmen; NOK roter Rahmen)**
-* `Zip` falls die PLZ einer `Location` gefunden wird wird diese beim wechseln des focus(onfocus) ins `Location` Feld geschrieben, falls `Location` Feld nicht schon gefüllt. #53
+* `Zip`: Wird die PLZ einer `Location` gefunden, wird diese beim wechseln des focus(onfocus) ins `Location` Feld geschrieben, falls `Location` Feld nicht bereits gefüllt.
 * Birthdate `input Types date`
 * Email2 `input Types email`
 * PhoneMobile `input Types tel`
