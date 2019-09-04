@@ -15,24 +15,24 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 **Event Status Definition seetings.js (Tooltip: Mehrsprachig zu jedem Status konfigurieren):**
 
 `Green`	Event:
-* AllowSubscriptionInternetByStatus = true
-* TypeOfSubscription != 1 (nicht erlaubt)
+* `AllowSubscriptionInternetByStatus = true`
+* `TypeOfSubscription != 1` (nicht erlaubt)
 * SubscriptionDateFrom, SubscriptionTimeFrom und SubscriptionDateTo, SubscriptionTimeTo now valid (From `null` wird Heute – 1 Tag als vergleichswert benutzt.)
-* FreeSeats > 0
+* `((FreeSeats > 0) && ((MaxParticipants - FreeSeats) < MinParticipants) || EventTypeId = 1)` (oder es ist ein Studiengang)
 
 `chartreuse` Event:
 * Wie `Green`
 * `(MaxParticipants-FreeSeats) >= MinParticipants`
 
 `Yellow` Event:
-* AllowSubscriptionInternetByStatus = true
-* TypeOfSubscription != 1 (nicht erlaubt)
+* `AllowSubscriptionInternetByStatus = true`
+* `TypeOfSubscription != 1` (nicht erlaubt)
 * SubscriptionDateFrom, SubscriptionTimeFrom und SubscriptionDateTo, SubscriptionTimeTo now not valid
 
 `Red` Event:
-* AllowSubscriptionInternetByStatus = true
-* TypeOfSubscription != 1(nicht erlaubt)
-* FreeSeats = 0
+* `AllowSubscriptionInternetByStatus = true`
+* `TypeOfSubscription != 1`(nicht erlaubt)
+* `FreeSeats = 0`
 
 `Orange` Wenn Green, Yellow und Red nicht zutreffen dann ist der Status Orange.
 
