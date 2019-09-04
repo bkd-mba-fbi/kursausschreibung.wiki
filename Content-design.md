@@ -2,6 +2,8 @@ Das Modul wurde mit dem Ansatz Mobile First entwickelt. Es beinhaltet die 2 Komp
 
 Bei jedem Routen Wechsel wird mittels `scrollIntoView({behavior: 'smooth'}` zum root Element `#kursausschreibung-root` gescrollt.
 
+**Filter:** Ist `event.DateFrom` in der Vergangenheit zum aktuellen Datum wird dieser `event` nicht mehr anzeigen.
+
 ### Startseite (Suchen)
 
 Komponenten | Daten/Funktion  | Mobil | Tablet | Desktop
