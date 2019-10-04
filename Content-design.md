@@ -1,6 +1,6 @@
 Das Modul wurde mit dem Ansatz Mobile First entwickelt. Es beinhaltet die 2 Komponenten Top-Navigation `100%` und Main `Grid 25% 50% 25%`. Es unterstützt 3 Breakpoints für Mobil, Tablet und Desktop . Hierzu hilft das CSS Framework (UIkit).
 
-Bei jedem Routen Wechsel wird mittels `scrollIntoView({behavior: 'smooth'}` zum root Element `#kursausschreibung-root` gescrollt.
+Bei jedem Routen Wechsel wird mittels `window.scrollTo({top: settings.headerOffset,behavior: "smooth"});` zum root Element `#kursausschreibung-root` gescrollt. Ausser beim Anmelden wird zum Anmeldeprozess gescrollt.
 
 **Filter:** Ist `event.DateFrom` in der Vergangenheit zum aktuellen Datum wird dieser `event` nicht mehr anzeigen.
 
