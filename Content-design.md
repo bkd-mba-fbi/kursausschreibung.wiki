@@ -130,8 +130,8 @@ Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTy
 * Email2 `input Types email` 
 * PhoneMobile `input Types tel`
 * PhonePrivate `input Types tel`
-* SocialSecurityNumber (EAN13 https://www.sozialversicherungsnummer.ch/aufbau-neu.htm)
-* StayPermit gefüllt muss auch StayPermitExpiry `date` ausgefüllt werden
+* SocialSecurityNumber: Es wird dem Benutzer/in abgenommen die Nummer korrekt zu formatieren. Der/die Benutzer/in kann nur Ganzzahlen eingeben. Sobald 16 Zeichen erreicht sind wird die Prüfziffer gemäss -> EAN13 https://www.sozialversicherungsnummer.ch/aufbau-neu.htm geprüft.
+* Wenn StayPermit gefüllt muss auch StayPermitExpiry `date` ausgefüllt werden
 
 
 **Anmeldedetails:**
