@@ -122,11 +122,12 @@ Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTy
 * Label `string`
 * FieldId `string`
 * Required `bool`
+* Feld `Location` kann ein datalist aktiviert werden -> `"datalist": "locationCodes"`
 
 **Folgende Felder werden oninput validiert (Ok grüner Rahmen; NOK roter Rahmen)**
-* `Zip`: Wird die PLZ einer `Location` gefunden, wird diese beim wechseln des focus(onfocus) ins `Location` Feld geschrieben, falls `Location` Feld nicht bereits gefüllt.
-* Birthdate `input Types date`
-* Email2 `input Types email`
+* `Location`: Bei wechseln des focus(onfocus) ins `Location` Feld wird anhand des `Zip` eine Datalist erstellt. Diese hilft dem Benutzer/in das `Location` Feld mit dem korrekten Ort auszufüllen. 
+* Birthdate `input Types date` Datum darf nicht grösser als der aktuelle Tag sein
+* Email2 `input Types email` 
 * PhoneMobile `input Types tel`
 * PhonePrivate `input Types tel`
 * SocialSecurityNumber (EAN13 https://www.sozialversicherungsnummer.ch/aufbau-neu.htm)
