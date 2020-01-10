@@ -28,5 +28,5 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
 * `languageOfInstructionFilter` Wenn `true` werden nur die Anlässe `languageOfInstruction` gemäss content Sprache angezeigt
 * `personDefaultValue` Personenfelder die nicht in Form sind oder nicht benötigt werden, können mittels dieser Eigenschaft auf einen Standardwert einstellen. Es wird der `null` value in Personenmodell überschrieben. bsp. `{"CountryId": "CH"}`
 * `headerOffset` Kann ein Offset in Pixel eingestellt werden, damit wenn ein Header sticky ist, dass scrollen zu den Elementen wie auch der sticky Anmeldeprozess immer korrekt dargestellt wird.
-* `showStartedEvents` Default `false` => Events die das **Datum Von** in der Vergangeheit liegt werden nicht mehr angezeigt. `true` => Events die das **Datum Bis** in der Vergangeheit liegt werden nicht mehr angezeigt.
+* `showStartedEvents` `false` => Events die das **Datum Von** in der Vergangeheit liegt werden nicht mehr angezeigt. `true` => Events die das **Datum Bis** in der Vergangeheit liegt werden nicht mehr angezeigt.
 ***
