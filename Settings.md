@@ -8,7 +8,6 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
   * Nach Anlasslevel
   * Nach AnlassTyp
   * Nach Status
-* `showStartedEvents` Laufende Anlässe können angezeigt werden
 * `itemsPerPage` Das Paging für die Anzahl Anlässe pro Seite ist konfigurierbar
 * `eventList` `eventDetails` Für die Anlassliste/-details sind der Titel und die angezeigten Felder konfigurierbar
 * `showBreadcrumbs` 
