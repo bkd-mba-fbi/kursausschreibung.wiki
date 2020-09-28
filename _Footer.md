@@ -1,3 +1,3 @@
 
-**Erziehungsdirektion des Kantons Bern, Mittelschul- und Berufsbildungsamt, Fachbereich Informatikanwendungen**
+**Bildungs- und Kulturdirektion des Kantons Bern, Mittelschul- und Berufsbildungsamt, Fachbereich Informatikanwendungen**
 Supportanfragen an: mba-fbi@erz.myhelpdesk.ch
