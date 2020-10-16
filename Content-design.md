@@ -124,10 +124,10 @@ Die auszufüllenden Felder können mit den folgenden Eigenschaften pro «EventTy
 * Label `string`
 * FieldId `string`
 * Required `bool`
-* Feld `Location` kann ein datalist aktiviert werden -> `"datalist": "locationCodes"`
+
+TypeAhead: `Zip`: oninput wird dem Benutzer PLZ und Ort vorgeschlagen. Wenn er auf ein Datensatz auswählt wird der Ort direkt ausgefüllt (Endpunkt `/PostalCodes/?filter.Code=~31*`). 
 
 **Folgende Felder werden oninput validiert (Ok grüner Rahmen; NOK roter Rahmen)**
-* `Location`: Bei wechseln des focus(onfocus) ins `Location` Feld wird anhand des `Zip` eine Datalist erstellt. Diese hilft dem Benutzer/in das `Location` Feld mit dem korrekten Ort auszufüllen. 
 * Birthdate `input Types date` Datum darf nicht grösser als der aktuelle Tag sein
 * Email2 `input Types email` 
 * PhoneMobile `input Types tel`
