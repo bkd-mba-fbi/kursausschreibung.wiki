@@ -151,6 +151,8 @@ Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
 `"VssStyle": "HE"` (Überschrift) wird Fett angezeigt und ohne Eingabefeld
 > ![DarstellungAnmeldedetails](/erz-mba-fbi/kursausschreibung/blob/develop/wiki/DarstellungAnmeldedetails.jpg)
 
+Anmeldedetail mit dem `"VssTypeId": 293, "VssType": "Text"` wird als Textarea angezeigt
+
 **DropdownItems:**
 * FormsOfAddress > `GET DropDownItems/FormsOfAddress`
 * Country > `GET DropDownItems/Countries`
