@@ -3,9 +3,9 @@
 Kursausschreibung ist ein Javascript Modul, das über die Rest API von [CLX.Evento](https://www.swisslearninghub.com/produkte/evento/) Anmeldungen an Anlass die im public Scope sind ermöglicht.
 
 ## RELEASENOTES
-Unter [releases](/erz-mba-fbi/kursausschreibung/releases) finden sie alle Releases. Jeder Release referenziert auf ein Projekt in diesem Projekt sind alle Issues referenziert die in diesem Release umgesetzt wurden.
+Unter [releases](/bkd-mba-fbi/kursausschreibung/releases) finden sie alle Releases. Jeder Release referenziert auf ein Projekt in diesem Projekt sind alle Issues referenziert die in diesem Release umgesetzt wurden.
 
-Sie können aber auch jederzeit den neusten [Build](https://erz-mba-fbi.github.io/kursausschreibung/kursausschreibung.zip) laden.
+Sie können aber auch jederzeit den neusten [Build](https://bkd-mba-fbi.github.io/kursausschreibung/kursausschreibung.zip) laden.
 
 ***
 ### Upgrade Vorgehen
@@ -18,8 +18,8 @@ Alle anderen Verzeichnisse und Dateien können Änderungen beinhalten sind aber 
 ***
 
 ## DOKUMENTATION
-* [Voraussetzungen](/erz-mba-fbi/kursausschreibung/wiki/Voraussetzungen)
-* [Responsive](/erz-mba-fbi/kursausschreibung/wiki/Responsive)
-* [Authentifizierung](/erz-mba-fbi/kursausschreibung/wiki/Authentifizierung)
-* [Settings](/erz-mba-fbi/kursausschreibung/wiki/Settings)
-* [Content design](/erz-mba-fbi/kursausschreibung/wiki/Content-design)
+* [Voraussetzungen](/bkd-mba-fbi/kursausschreibung/wiki/Voraussetzungen)
+* [Responsive](/bkd-mba-fbi/kursausschreibung/wiki/Responsive)
+* [Authentifizierung](/bkd-mba-fbi/kursausschreibung/wiki/Authentifizierung)
+* [Settings](/bkd-mba-fbi/kursausschreibung/wiki/Settings)
+* [Content design](/bkd-mba-fbi/kursausschreibung/wiki/Content-design)
