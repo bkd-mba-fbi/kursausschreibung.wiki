@@ -74,9 +74,8 @@ Sind Lektionen auf dem Event, wird das Label zum Link für eine ics Datei die al
 * **`DESCRIPTION`**: `lesson.Designation`
 
 _bsp. Darstellung_
-> * 27.03.2018 10:00 – 12:00
-> * 25.04.2018 11:15 – 12:00
-> * 26.04.2018 09:00 – 12:00
+> * Fr, 30. Oktober 2020 09:00 - 16:00
+> * Sa, 31. Oktober 2020 09:00 - 16:00
 
 **Anmeldebutton:**
 * Label mehrsprachig
