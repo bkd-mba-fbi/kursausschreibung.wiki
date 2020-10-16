@@ -4,6 +4,8 @@ Bei jedem Routen Wechsel wird mittels `window.scrollTo({top: settings.headerOffs
 
 **Filter:** Ist `event.DateFrom` in der Vergangenheit zum aktuellen Datum wird dieser `event` nicht mehr anzeigen.
 
+Alle Datumsangaben werden `{Wochentag kurz, Tag, Monat ausgeschrieben, Jahr}` angezeigt -> bsp Fr, 23. Oktober 2020
+
 ### Startseite (Suchen)
 
 Komponenten | Daten/Funktion  | Mobil | Tablet | Desktop
