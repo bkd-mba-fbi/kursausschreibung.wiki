@@ -16,6 +16,7 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
 * `canDoSubscription` Bei welchem Status können Anmeldungen gemacht werden (z.B. `"red": true` heisst, es können Anmeldungen auf die Warteliste gemacht werden)
 * `formFields` Pro «Anlasstyp» kann gesteuert werden, welche Felder der Personendaten angezeigt werden und welche Pflicht sind
   * Bemerkung unter dem input Feld (bsp. Geburtsdatum darf nicht grösser Heute sein) `"showHint": true, "hintClassNames": "uk-text-meta"`
+  * Zeigt placeholder im input Feld `"options": {"showPlaceholder": true}`
 * `showLanguageButton` Die Möglichkeit zur Sprachumstellung in der Navigation kann ausgeschaltet werden
 * `local` Das Modul ist zweisprachig (de-CH, fr-CH): die Texte sind frei übersetzbar
 * `status-lamps` Das Ampelsystem für die Anmeldung auf publizierte Anlässe lässt sich individuell einstellen
