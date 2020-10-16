@@ -140,7 +140,7 @@ TypeAhead: `Zip`: oninput wird dem Benutzer PLZ und Ort vorgeschlagen. Wenn er a
 Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
 
 * DropdownItems
-* Required
+* Required oder `"VssInternet": "M"`
 * ShowAsRadioButtons
 * Sort
 * Tooltip
