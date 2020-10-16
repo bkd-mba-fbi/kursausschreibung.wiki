@@ -13,6 +13,7 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
 * `showBreadcrumbs` 
 * `showEventText `Anlasstexte können ein- und ausgeblendet werden. Formatierungen aus Evento NG werden auch in HTML gleich dargestellt.
 * `badgeFreeSeats` Anzahl freier Plätze als Batch einblendbar
+  * `"subscriptionYellowDisable": false` Nach Ablauf der Anmeldefrist wird die Anzahl freier Plätze nicht mehr angezeigt
 * `canDoSubscription` Bei welchem Status können Anmeldungen gemacht werden (z.B. `"red": true` heisst, es können Anmeldungen auf die Warteliste gemacht werden)
 * `formFields` Pro «Anlasstyp» kann gesteuert werden, welche Felder der Personendaten angezeigt werden und welche Pflicht sind
   * Bemerkung unter dem input Feld (bsp. Geburtsdatum darf nicht grösser Heute sein) `"showHint": true, "hintClassNames": "uk-text-meta"`
