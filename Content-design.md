@@ -62,6 +62,10 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 **Definition EventText**
 
 Es gibt immer 2 Objekte des EventText (pro AnlassId und CultureInfo). Die Number ist dabei die Beziehung zwischen Label und Memo. Der Type kennzeichnet «Label» oder «Memo». Im Value ist der effektive Wert.
+
+**EventText Feld 13**
+
+Ist im Event Text 13 eine URL vorhanden wird dieser Link beim Anmelde Button hinterlegt (`target:"_blank"`). Der Freie Plätze counter wird ausgeblendet.
 ***
 
 **Lektionen:**
