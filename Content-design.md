@@ -170,6 +170,15 @@ Anmeldedetail mit dem `"VssTypeId": 293, "VssType": "Text"` wird als Textarea an
 * Zip
 * Location
 
+**Weitere Personen anmelden**
+
+* Wenn das Anmeldedatail Id 10893 vorhanden ist wird am Ende des Anmelde Form der Button `Weitere Personen anmelden` angezeigt
+* Für jede Person wird eine Überschrift (Person 1, Person 2 usw.) dargestellt
+* Wenn beim Button weitere Person anmelden die Freien Plätze erreicht ist, wird ein Modal mit einer Fehlermeldung angezeigt
+* Die FormFields für weiter Person kann im `settings.js` unter `formFields.[EventTypeId].additionalPeopleFields` definiert werden. Wenn nicht definiert wird ein Fallback auf die formFields des ersten Form angezeigt.
+* Alle Anmeldedetails die der erste Person angegeben hat werden übernommen und im Anmeldedetail 10893 wird die Anzahl zusätzlichen Personen erfasst
+* **Validierung**: Wird der dataType=email auch bei den weiteren Personen angezeigt. Wird validiert ob die Mailadresse nicht mehrfach vorhanden ist. Wenn ja, erscheint eine Fehlermeldung (`Die Mail muss unterschiedlich sein, ansonsten kann das Formular nicht übermittelt werden.`).
+
 **Anmeldedetails (SubscriptionDetails)**
 * `GET Events/{idevent}/SubscriptionDetails`
 
