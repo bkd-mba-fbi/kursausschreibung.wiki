@@ -20,7 +20,7 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 
 `Green`	Event:
 * `AllowSubscriptionInternetByStatus = true`
-* `TypeOfSubscription != 1` (nicht erlaubt)
+* `TypeOfSubscription === 4` (Standard 2: Person hat kein User-Account)
 * SubscriptionDateFrom, SubscriptionTimeFrom und SubscriptionDateTo, SubscriptionTimeTo now valid (From `null` wird Heute – 1 Tag als vergleichswert benutzt.)
 * `((FreeSeats > 0) && ((MaxParticipants - FreeSeats) < MinParticipants) || EventTypeId = 1)` (oder es ist ein Studiengang)
 
@@ -30,12 +30,12 @@ Main rechts | Konfigurierbarer Bereich -> Logo, Links auf andere URL (mit Logo),
 
 `Yellow` Event:
 * `AllowSubscriptionInternetByStatus = true`
-* `TypeOfSubscription != 1` (nicht erlaubt)
+* `TypeOfSubscription === 4` (Standard 2: Person hat kein User-Account)
 * SubscriptionDateFrom, SubscriptionTimeFrom und SubscriptionDateTo, SubscriptionTimeTo now not valid
 
 `Red` Event:
 * `AllowSubscriptionInternetByStatus = true`
-* `TypeOfSubscription != 1`(nicht erlaubt)
+* `TypeOfSubscription === 4` (Standard 2: Person hat kein User-Account)
 * `FreeSeats = 0`
 
 `Orange` Wenn Green, Yellow und Red nicht zutreffen dann ist der Status Orange.
