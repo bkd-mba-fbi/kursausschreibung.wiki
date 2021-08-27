@@ -153,9 +153,22 @@ Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
 * `VssBezeichnung`
 
 `"VssStyle": "HE"` (Überschrift) wird Fett angezeigt und ohne Eingabefeld
-> ![DarstellungAnmeldedetails](/erz-mba-fbi/kursausschreibung/blob/develop/wiki/DarstellungAnmeldedetails.jpg)
+> ![DarstellungAnmeldedetails](/bkd-mba-fbi/kursausschreibung/blob/develop/wiki/DarstellungAnmeldedetails.jpg)
 
 Anmeldedetail mit dem `"VssTypeId": 293, "VssType": "Text"` wird als Textarea angezeigt
+
+**Anmeldedetail Dateien hochladen:** 
+* Es werden die Werte VssStyle DA = Zip | PD = PDF | PF = JPG unterstützt.
+* Falls MaxFileSize (Byte) vorhanden wird diese geprüft
+* Wird der Filetype nicht akzeptiert erscheint eine Fehlermeldung. Es wird allerdings bereits beim File Upload eingeschränkt, dass nur die zulässigen Files angezeigt werden
+* Bei PF wird geprüft ob das JPG dem Format 300x400 entspricht
+* Ist das File validiert wird der Button Text durch den Filenamen ersetzt und ein Delete icon wird am ende dargestellt damit das File wieder gelöscht werden kann.
+
+> ![DateiUpload](/bkd-mba-fbi/kursausschreibung/blob/develop/wiki/DateiUpload.png)
+
+Upload Files:
+1. In einer Funktion werden der Endpunkte POST `SubscriptionDetails/files` der den Upload Bereich erstellt.
+2. Das File wird von base64 nach arrayBuffer konvertiert und über PUT `response location header aus schritt 1` hochgeladen.
 
 **DropdownItems:**
 * FormsOfAddress > `GET DropDownItems/FormsOfAddress`
