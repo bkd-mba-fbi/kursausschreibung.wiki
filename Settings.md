@@ -31,4 +31,5 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
 * `personDefaultValue` Personenfelder, die nicht im Formular sind oder nicht benötigt werden, können mittels dieser Eigenschaft auf einen Standardwert eingestellt werden. Der `null` value wird im Personenmodell überschrieben. Bsp.: `{"CountryId": "CH"}`
 * `headerOffset` Es kann ein Offset in Pixel eingestellt werden, damit bei einem sticky Header das Scrollen zu den Elementen wie auch der sticky Anmeldeprozess korrekt dargestellt werden.
 * `showStartedEvents` `false` => Anlässe, bei denen das **Datum von** in der Vergangenheit liegt, werden nicht mehr angezeigt. `true` => Anlässe, bei denen das **Datum bis** in der Vergangenheit liegt, werden nicht mehr angezeigt.
+* `eventSubtitle` In dieser Konfiguration kann ein Zeichen (bsp. `>`) angegeben werden. Diese Zeichen führt dazu das aus dem Feld Anlassbezeichnung wenn das Zeichen vorkommt alles nach diesem Zeichen auf ein Untertitel geschrieben wird. Wurde entwickelt das Schulen z.B. den Kurs als ABGESAGT oder VERSCHOBEN markieren können
 ***
