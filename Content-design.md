@@ -142,14 +142,14 @@ TypeAhead: `Zip`: oninput wird dem Benutzer PLZ und Ort vorgeschlagen. Wenn er a
 **Anmeldedetails:**
 Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
 
-* DropdownItems
-* Required oder `"VssInternet": "M"`
-* ShowAsRadioButtons
-* Sort
-* Tooltip
-* VssStyle
-* ReadOnly
-* VssBezeichnung
+* `DropdownItems`
+* `"VssInternet": "M"`
+* `ShowAsRadioButtons`
+* `Sort`
+* `Tooltip`
+* `VssStyle`
+* `ReadOnly`
+* `VssBezeichnung`
 
 `"VssStyle": "HE"` (Überschrift) wird Fett angezeigt und ohne Eingabefeld
 > ![DarstellungAnmeldedetails](/erz-mba-fbi/kursausschreibung/blob/develop/wiki/DarstellungAnmeldedetails.jpg)
