@@ -19,7 +19,7 @@ Ist in Evento im Konfigeintrag `WebM_AnlassCodes_Public_AllowedGroup` ein Codegr
 
 **Event Status Definition seetings.js (Tooltip: Mehrsprachig zu jedem Status konfigurieren):**
 
-Alle Stauts werden zusätzlich mit einem icon dargestellt, damit Intressenten mit einer Sehbehinderung auch erkennen können was der Status der Veranstaltung oder des Kurs ist.
+Alle Status werden zusätzlich mit einem icon dargestellt, damit Interessenten mit einer Sehbehinderung auch erkennen können was der Status der Veranstaltung oder des Kurs ist.
 
 `Green`	Event (icon pencil):
 * `AllowSubscriptionInternetByStatus = true`
