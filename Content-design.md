@@ -19,27 +19,29 @@ Ist in Evento im Konfigeintrag `WebM_AnlassCodes_Public_AllowedGroup` ein Codegr
 
 **Event Status Definition seetings.js (Tooltip: Mehrsprachig zu jedem Status konfigurieren):**
 
-`Green`	Event:
+Alle Stauts werden zusätzlich mit einem icon dargestellt, damit Intressenten mit einer Sehbehinderung auch erkennen können was der Status der Veranstaltung oder des Kurs ist.
+
+`Green`	Event (icon pencil):
 * `AllowSubscriptionInternetByStatus = true`
 * `TypeOfSubscription === 4` (Standard 2: Person hat kein User-Account)
 * SubscriptionDateFrom, SubscriptionTimeFrom und SubscriptionDateTo, SubscriptionTimeTo now valid (From `null` wird Heute – 1 Tag als vergleichswert benutzt.)
 * `((FreeSeats > 0) && ((MaxParticipants - FreeSeats) < MinParticipants) || EventTypeId = 1)` (oder es ist ein Studiengang)
 
-`chartreuse` Event:
+`chartreuse` Event (icon check):
 * Wie `Green`
 * `(MaxParticipants-FreeSeats) >= MinParticipants`
 
-`Yellow` Event:
+`Yellow` Event (icon clock):
 * `AllowSubscriptionInternetByStatus = true`
 * `TypeOfSubscription === 4` (Standard 2: Person hat kein User-Account)
 * SubscriptionDateFrom, SubscriptionTimeFrom und SubscriptionDateTo, SubscriptionTimeTo now not valid
 
-`Red` Event:
+`Red` Event (icon close):
 * `AllowSubscriptionInternetByStatus = true`
 * `TypeOfSubscription === 4` (Standard 2: Person hat kein User-Account)
 * `FreeSeats = 0`
 
-`Orange` Wenn Green, Yellow und Red nicht zutreffen dann ist der Status Orange.
+`Orange` Wenn Green, Yellow und Red nicht zutreffen dann ist der Status Orange (icon ban).
 
 ### Detailbeschreibung (Anlass)
 
