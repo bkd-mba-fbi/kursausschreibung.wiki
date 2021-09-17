@@ -163,7 +163,7 @@ Anmeldedetail mit dem `"VssTypeId": 293, "VssType": "Text"` wird als Textarea an
 * Es werden die Werte VssStyle DA = Zip | PD = PDF | PF = JPG unterstützt.
 * Falls MaxFileSize (Byte) vorhanden wird diese geprüft
 * Wird der Filetype nicht akzeptiert erscheint eine Fehlermeldung. Es wird allerdings bereits beim File Upload eingeschränkt, dass nur die zulässigen Files angezeigt werden
-* Bei PF wird geprüft ob das JPG dem Format 300x400 entspricht
+* Bei PF (Image) wird das Foto in einem Rahmen angezeigt, damit es auf 300x400 zentriert, gezoomt zugeschnitten werden kann. Diese Feature wurde mittels der [JS Lib Croppie](https://foliotek.github.io/Croppie/) umgesetzt.
 * Ist das File validiert wird der Button Text durch den Filenamen ersetzt und ein Delete icon wird am ende dargestellt damit das File wieder gelöscht werden kann.
 
 > ![DateiUpload](/bkd-mba-fbi/kursausschreibung/blob/develop/wiki/DateiUpload.png)
