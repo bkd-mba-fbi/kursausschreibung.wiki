@@ -176,7 +176,7 @@ Upload Files:
 * FormsOfAddress > `GET DropDownItems/FormsOfAddress`
 * Country > `GET DropDownItems/Countries`
 * NativeLanguage > `GET DropDownItems/NativeLanguages`
-* Nationality > GET `DropDownItems/Nationalities`
+* Nationality > GET `DropDownItems/Nationalities` > der Code 8100 Schweiz wird als Standard Wert gesetzt im Select
 * StayPermit > GET `DropDownItems/StayPermits`
 * Profession > GET `DropDownItems/Professions`
 
