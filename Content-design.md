@@ -149,7 +149,7 @@ Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
 * `"VssInternet": "M"`
 * `ShowAsRadioButtons`
 * `Sort`
-* `Tooltip`
+* `Tooltip` Wird als Hinweis im form mit der `class="uk-meta"` dargestellt
 * `VssStyle`
 * `ReadOnly`
 * `VssBezeichnung`
@@ -158,6 +158,15 @@ Folgende Eigenschaften werden für die Darstellung ausgewertet werden:
 > ![DarstellungAnmeldedetails](/bkd-mba-fbi/kursausschreibung/blob/develop/wiki/DarstellungAnmeldedetails.jpg)
 
 Anmeldedetail mit dem `"VssTypeId": 293, "VssType": "Text"` wird als Textarea angezeigt
+
+**Anmeldedetail _Sichtbarkeit ist abhängig von_ aus NG**
+
+* Alle Anmeldedetails die von einem anderen abhängig sind werden beim Initial laden mit der `class=uk-hidden` versehen
+* Es werden Datentypen unterstützt -> `checkbox, date, dropdown, freeform-dropdown, file, number, string, textarea`
+* Es werden folgende Operatoren unterstützt -> `contains, not contains, empty, not empty`
+* Mittels `focusOut` wird geprüft, ob die Bedingung für die Sichtbarkeit `true` ist
+* Soll das Anmeldedetail sichtbar gestellt werden. Wird die `class="uk-hidden"` entfernt und die Eigenschaft required auf true gestellt
+* Ist die Sichtbarkeit nicht mehr gewährleistet wird die `class="uk-hidden"` hinzugefügt und die Eigenschaft required auf false gestellt
 
 **Anmeldedetail Dateien hochladen:** 
 * Es werden die Werte VssStyle DA = Zip | PD = PDF | PF = JPG unterstützt.
