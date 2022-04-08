@@ -213,6 +213,8 @@ Beim POST muss die folgende Reihenfolge eingehalten werden: Vor der definitiven 
 1. `POST Persons/` > Wenn 202 Accepted mit dem Custom-Header > X-Duplicate als Anwort zurück kommt wird ein PUT Request abgesetzt. Wird beim PUT (Duplikat) ein Error `> http-status 400 < 499` zurückgemeldet. Wird ein Anmeldung ohne Änderung der Personendaten vorgenommen
 2. `POST Addresses/` (idPerson)
 3. `POST Subscriptions/` (idEvent, idPerson). Bei einem error `> http-status 400 zwischen 499` wird dem Benutzer die Fehlermeldung der Antwort angezeigt.
+4. Ist die Anmeldung erfolgreich, aber in `POST SubscriptionsDetails/Files` wird ein 4xx oder 5xx Error vom Server gemeldet wird auf der Bestätigungsseite eine Warnung angezeigt (locale key `subscriptionFilesUploadFailed`).
+<img width="571" alt="image" src="https://user-images.githubusercontent.com/41326409/162374697-bbec71cc-3232-4ac2-ad41-cb9889d31264.png">
 
 ### Bestätigung (Anmeldung)
 
