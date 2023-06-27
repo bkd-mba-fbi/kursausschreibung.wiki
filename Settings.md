@@ -16,7 +16,7 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
 * `badgeFreeSeats` Anzahl freier Plätze als Batch einblendbar
   * `"subscriptionYellowDisable": false` Nach Ablauf der Anmeldefrist wird die Anzahl freier Plätze nicht mehr angezeigt
 * `canDoSubscription` Bei welchem Status können Anmeldungen gemacht werden (z.B. `"red": true` heisst, es können Anmeldungen auf die Warteliste gemacht werden)
-* `formFields` Pro «Anlasstyp» kann gesteuert werden, welche Felder der Personendaten angezeigt werden und welche Pflicht sind
+* `formFields` Pro EventTypeId > EventCategoryId können form Felder definiert werden. Falls keine Felder gemäss EventCategoryId vorhanden gibt es weiterhin das Fallback auf EventTypeId. Wenn dort auch keine vorhanden sind, dann wird weiterhin auf default weitergeleitet. Welche Felder der Personendaten angezeigt werden und welche Pflicht sind kann auch hier eingestellt werden. 
   * Bemerkung unter dem input Feld (bsp. Geburtsdatum darf nicht grösser Heute sein) `"showHint": true, "hintClassNames": "uk-text-meta"`
   * Zeigt placeholder im input Feld `"options": {"showPlaceholder": true}`
 * `showLanguageButton` Die Möglichkeit zur Sprachumstellung in der Navigation kann ausgeschaltet werden
