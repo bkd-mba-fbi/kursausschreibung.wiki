@@ -1,5 +1,17 @@
 Das Modul wurde mit dem Ansatz Mobile First entwickelt. Es beinhaltet die 2 Komponenten Top-Navigation `100%` und Main `Grid 25% 50% 25%`. Es unterstützt 3 Breakpoints für Mobil, Tablet und Desktop . Hierzu hilft das CSS Framework (UIkit).
 
+Suchmaschienenoptimierung mit element `application/ld+json` in head des document. Für jeden event der auf der Webseite angezeigt wird, wird ein `schema.org @type = course` erstellt. 
+
+```
+@context = 'https://schema.org/';
+@type = 'Course'
+name = event.Designation
+description = EventCategory + event.text.label + event.text.memo 
+courseCode = event.Number
+provider = {type: 'Organization', name: event.Host}
+url = getRootModulUrl() + '#/uid/' + event.Id;
+```
+
 Bei jedem Routen Wechsel wird mittels `window.scrollTo({top: settings.headerOffset,behavior: "smooth"});` zum root Element `#kursausschreibung-root` gescrollt. Ausser beim Anmelden wird zum Anmeldeprozess gescrollt.
 
 **Filter:** Ist `event.DateFrom` in der Vergangenheit zum aktuellen Datum wird dieser `event` nicht mehr anzeigen.
