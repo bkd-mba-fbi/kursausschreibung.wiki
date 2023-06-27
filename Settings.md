@@ -34,6 +34,7 @@ Im `settings.js` File können diverse Einstellungen zum verhalten des Moduls ein
 * `showStartedEvents` `false` => Anlässe, bei denen das **Datum von** oder **Anmeldung bis** in der Vergangenheit liegt, werden nicht mehr angezeigt. `true` => Anlässe, bei denen das **Datum bis** in der Vergangenheit liegt, werden nicht mehr angezeigt.
 * `subscriptionWithLoginURL` Sie können hier eine Basis Url angeben wo das gleiche Modul hinter einem Login integriert. Wenn nicht `null` wird in den Anlassdetails ein Button "Anmelden mit Login" angezeigt mit dem href auf die `subscriptionWithLoginURL` und allem was nach dem `#` in der Anlassdetail Url steht ergänzt + `/subscribe`
 * `eventSubtitle` In dieser Konfiguration kann ein Zeichen (bsp. `>`) angegeben werden. Diese Zeichen führt dazu das aus dem Feld Anlassbezeichnung wenn das Zeichen vorkommt alles nach diesem Zeichen auf ein Untertitel geschrieben wird. Wurde entwickelt das Schulen z.B. den Kurs als ABGESAGT oder VERSCHOBEN markieren können
-* `displayGrid` Standard ist eventlist Der eingestellte Wert wird im localStroage `listViewGrid` gespeichert > grid(true) or list(false)
+* `displayGrid` Standard ist eventlist Der eingestellte Wert wird im localStroage `listViewGrid` gespeichert > grid(true)/list(false)
+* `howManyLessonsShow` Integer Grenzwert ab dem die Lektionen collapsed dargestellt werden. 
   
 ***
