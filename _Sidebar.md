@@ -6,3 +6,5 @@
 * [Authentifizierung](/erz-mba-fbi/kursausschreibung/wiki/Authentifizierung)
 * [Settings](/erz-mba-fbi/kursausschreibung/wiki/Settings)
 * [Content design](/erz-mba-fbi/kursausschreibung/wiki/Content-design)
+## ENTWICKLUNG
+* [Dependabot-Prozess](/bkd-mba-fbi/kursausschreibung/wiki/Dependabot-Prozess)

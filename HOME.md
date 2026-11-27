@@ -23,3 +23,6 @@ Alle anderen Verzeichnisse und Dateien können Änderungen beinhalten sind aber 
 * [Authentifizierung](/bkd-mba-fbi/kursausschreibung/wiki/Authentifizierung)
 * [Settings](/bkd-mba-fbi/kursausschreibung/wiki/Settings)
 * [Content design](/bkd-mba-fbi/kursausschreibung/wiki/Content-design)
+
+## ENTWICKLUNG
+* [Dependabot-Prozess](/bkd-mba-fbi/kursausschreibung/wiki/Dependabot-Prozess): wie wir die Pakete aktuell halten
